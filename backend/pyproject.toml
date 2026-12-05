@@ -28,7 +28,7 @@ boto3 = "^1.44.9"
 tenacity = "^9.2.1"
 python-socketio = "^5.18.1"
 pymongo = "^4.18.3"
-sentry-sdk = {extras = ["fastapi"], version = "^2.75.0"}
+sentry-sdk = {extras = ["fastapi"], version = "^3.0.1"}
 langfuse = "^4.18.0"
 pydantic-settings = "^2.12"
 
