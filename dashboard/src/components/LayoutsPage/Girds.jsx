@@ -1,6 +1,5 @@
 import React from "react";
-import { Container, Typography } from "@mui/material";
-import Grid from "@mui/material/Grid2"; // since it is Grid V2 it cannot be imported from @mui/material like other elements
+import { Container, Grid, Typography } from "@mui/material";
 
 import Paper from "@mui/material/Paper";
 import { styled } from "@mui/material/styles";
