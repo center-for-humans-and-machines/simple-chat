@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The dashboard uses Material UI 9, up from Material UI 6 (SIM-92)
 - The frontend runs on React 19, up from React 18, and no longer installs
   the unused `react-query` package (SIM-84)
 - The backend uses Beanie 2 and PyMongo's async client, up from Beanie 1.30

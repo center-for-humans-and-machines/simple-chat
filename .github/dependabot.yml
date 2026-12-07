@@ -58,6 +58,10 @@ updates:
       default-days: 7
     assignees: [rodrigobdz, alidasmeh]
     groups:
+      # @mui/icons-material requires the same major version of
+      # @mui/material; one-package major bumps fail to install (#98, #99).
+      mui:
+        patterns: ["@mui/*"]
       npm-minor-patch:
         update-types: [minor, patch]
   - package-ecosystem: docker
