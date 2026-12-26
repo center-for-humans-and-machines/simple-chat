@@ -11,7 +11,7 @@ repos:
       - id: check-merge-conflict
 
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
 
@@ -24,7 +24,7 @@ repos:
         types: [shell]
 
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.16.1
+    rev: v2.17.0
     hooks:
       - id: hadolint
 
@@ -50,7 +50,7 @@ repos:
         exclude: (^frontend/package-lock\.json$|^dashboard/package-lock\.json$)
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--select, E4,E7,E9,F, --ignore, E711,E712]
