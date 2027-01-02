@@ -1,5 +1,5 @@
 # Base stage
-FROM node:25-bookworm AS build
+FROM node:26-bookworm AS build
 
 # Set working directory
 WORKDIR /usr/src/app
